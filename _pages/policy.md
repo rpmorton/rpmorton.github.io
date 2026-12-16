@@ -14,3 +14,5 @@ author_profile: true
 
 ### [Firms, Trade, and Development](https://www.theigc.org/blogs/new-research-insights-firms-trade-and-development)
 
+### [Organisations and service quality](https://www.theigc.org/publications/organisations-and-service-quality-evidence-kampalas-motorcycle-taxis)
+
